@@ -29,12 +29,12 @@ type Entry struct {
 var List = []Entry{}
 var Labels = map[string]string{}
 
-//NilCast makes no change to the value
+// NilCast makes no change to the value
 func NilCast(in interface{}) (out interface{}, err error) {
 	return in, nil
 }
 
-//Add registers cast functions. the functions may be nil to indicate that no value change on cast
+// Add registers cast functions. the functions may be nil to indicate that no value change on cast
 func Add(from CharacteristicId, to CharacteristicId, distance int64, cast CastFunction) {
 	List = append(List, Entry{
 		From:     from,
