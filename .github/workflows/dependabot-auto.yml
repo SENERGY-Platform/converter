@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  MIN_AGE_DAYS: 3
+  MIN_AGE_DAYS: 0
   # Whether dependabot-rollout.yml rolls merged Go updates out to the senergy cluster.
   AUTO_ROLLOUT: 'true'
 
